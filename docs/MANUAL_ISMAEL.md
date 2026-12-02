@@ -9,7 +9,7 @@
 | `src/Contour.cpp` | Implementar la clase `Contour` (el "skyline" de bloques ya colocados) |
 | `src/BStarTree.cpp` | Implementar `buildInitial`, `pack`, `swapBlocks`, `isValid`, `toString` (y `moveNode` como extra) |
 
-**No toques** los `.hpp` de `include/thermoplace/`. Son el contrato con Eimi y Jose; si necesitas cambiar algo, avísale al grupo primero. Tampoco modifiques los tests.
+**No toques** los `.hpp` de `include/thermoplace/`. Son el contrato con Eimi y José; si necesitas cambiar algo, avísale al grupo primero. Tampoco modifiques los tests.
 
 Tus tests no dependen de nadie: construyen los bloques a mano. Puedes trabajar desde el minuto uno.
 
@@ -38,7 +38,7 @@ Los demás no pueden clonar hasta que esto esté listo. Necesitas Git y Antigrav
    ```
 
    La primera vez que hagas `push` se abre el navegador para iniciar sesión en GitHub: acepta.
-4. En GitHub: **Settings → Collaborators → Add people** → agrega a Eimi y a Jose (con su usuario o correo). Al aceptar la invitación quedan con permiso de escritura, así Eimi puede hacer merge de los Pull Requests.
+4. En GitHub: **Settings → Collaborators → Add people** → agrega a Eimi y a José (con su usuario o correo). Al aceptar la invitación quedan con permiso de escritura, así Eimi puede hacer merge de los Pull Requests.
 5. Manda el link al grupo: *"ya está el repo, clónenlo siguiendo docs/ANTIGRAVITY.md, sección 5"*.
 6. Crea tu rama y empieza: `git checkout -b ismael/bstar`.
 
@@ -172,7 +172,7 @@ Luego abre un Pull Request hacia `main` en GitHub y avisa a Eimi para que lo int
 
 ## Checklist antes de avisar "listo"
 
-- [ ] Repo creado, esqueleto en `main`, Eimi y Jose agregados (I0)
+- [ ] Repo creado, esqueleto en `main`, Eimi y José agregados (I0)
 - [ ] `build.bat` compila sin errores
 - [ ] `build\thermoplace_tests.exe ismael` → `TOTAL: 10/10`
 - [ ] Solo cambiaste `src/Contour.cpp` y `src/BStarTree.cpp`

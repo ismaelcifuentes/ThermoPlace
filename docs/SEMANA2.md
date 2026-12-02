@@ -8,7 +8,7 @@ Como en la semana 1, los `.hpp` nuevos ya definen qué recibe y qué devuelve ca
 | Persona | Archivos | Tareas | Prueba |
 |---|---|---|---|
 | **Ismael** | `src/BStarTree.cpp`, `src/Annealer.cpp` | I7 `moveNode`, I8 `anneal` | `thermoplace_tests ismael` |
-| **Jose** | `src/Cost.cpp`, `src/Exporters.cpp` | J8 función de costo, J9 gráfica de convergencia | `thermoplace_tests jose` |
+| **José** | `src/Cost.cpp`, `src/Exporters.cpp` | J8 función de costo, J9 gráfica de convergencia | `thermoplace_tests jose` |
 | **Eimi** | `src/Report.cpp`, `app/main.cpp` | E9 reportes CSV, E8 opciones `--sa` en el programa (al final, integra) | `thermoplace_tests eimi` |
 
 Contratos nuevos: `include/thermoplace/Annealer.hpp`, `Cost.hpp`, `Report.hpp` y `exportConvergenceSVG` en `Exporters.hpp`. **No los cambien** sin avisar al grupo.
@@ -39,9 +39,9 @@ Prueba: `thermoplace_tests bstar_extra`.
 4. Al final de cada temperatura agrega un `SATracePoint` y enfría: `T = cooling * T`. Para cuando `T < minTempRatio * T0`.
 5. Al terminar, deja en `tree` el mejor árbol y en `d` sus rotaciones y posiciones.
 
-Prueba: `thermoplace_tests anneal` (usa un costo simple, el área; no depende de Jose).
+Prueba: `thermoplace_tests anneal` (usa un costo simple, el área; no depende de José).
 
-## Jose
+## José
 
 ### J8. Función de costo (unos 40 min) — `src/Cost.cpp`
 
@@ -67,7 +67,7 @@ Prueba: `thermoplace_tests convergence`. Abre `results\test_convergence.svg` en 
 
 Prueba: `thermoplace_tests report`.
 
-### E8. Opciones de SA en el programa (1–2 h) — `app/main.cpp`, cuando Ismael y Jose hagan merge
+### E8. Opciones de SA en el programa (1–2 h) — `app/main.cpp`, cuando Ismael y José hagan merge
 
 Nuevas opciones: `--sa` (usar SA en vez de búsqueda aleatoria), `--alpha A` (0.5), `--outline-weight W` (0), `--cooling C` (0.95), `--runs-csv FILE` (por defecto `results/runs.csv`).
 Con `--sa`: `CostNorm` desde las métricas iniciales, `CostWeights` desde las opciones, un lambda `cost` que llame a `computeCost(computeMetrics(x), x, w, norm)`, y `anneal`. Después escribe `results/<bench>_trace.csv`, `results/<bench>_convergence.svg`, el SVG/FLP `best`, y una línea en el CSV de corridas (también para `random`, con `method = "random"`). Mide el tiempo con `std::chrono::steady_clock`.

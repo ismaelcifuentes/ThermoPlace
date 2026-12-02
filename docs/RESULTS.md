@@ -68,7 +68,7 @@ Referencias:
 1. Y.-C. Chang, Y.-W. Chang, G.-M. Wu y S.-W. Wu, "B*-Trees: A New Representation for Non-Slicing Floorplans", en *Proc. ACM/IEEE Design Automation Conference (DAC)*, 2000, pp. 458–463.
 2. T.-C. Chen y Y.-W. Chang, "Modern Floorplanning Based on B*-Tree and Fast Simulated Annealing", *IEEE Trans. Computer-Aided Design of Integrated Circuits and Systems*, vol. 25, no. 4, pp. 637–650, abr. 2006.
 
-## Definición de HPWL (Jose, J10)
+## Definición de HPWL (José, J10)
 
 **Nuestra definición** (`computeHPWL` en `src/Metrics.cpp`). Para cada net se toma la caja más pequeña que encierra todos sus pines y se suma su medio perímetro:
 
@@ -147,7 +147,7 @@ Qué cambia frente a E13:
 - **ami33:** con el peso 0,25 la Tmax media baja 5,72 °C (85,63 a 79,92 °C) con 5,2 puntos más de espacio muerto, y los 5 floorplans caben. En E13 el mismo peso bajaba 1,18 °C. El peso 0,5 casi no agrega: 6,15 °C en total, con 20,2 % de espacio muerto.
 - **ami49:** el peso térmico no baja la Tmax: 158,80 °C con peso 0, 159,15 con 0,25 y 159,29 con 0,5, y con peso solo caben 3/5 floorplans. Es el mismo límite que en E13: el outline casi no deja espacio libre.
 - **Parte que depende de la colocación.** El nodo del paquete queda en 46,38 °C (ami33) y 89,01 °C (ami49). En ami33 el peso 0,25 baja Tmax − T_paquete de 39,25 a 33,53 K (15 %); en E13, 13 %. En proporción es parecido, pero sobre una subida de 39,3 K en vez de 8,9 K, así que da casi 5 veces más grados con menos área.
-- **Validación en HotSpot (J17, Jose; corrido con v1.0).** Con este rango de potencia el modelo ya no queda a 1 °C de HotSpot: el error medio por bloque es 1,9 °C en ami33 y 3,6 °C en ami49, donde la Tmax queda unos 5 °C por debajo (`docs/VALIDATION.md`, sección 6). Para ver si el peso térmico baja la Tmax **de verdad**, se pasaron por HotSpot los floorplans de peso 0 y 0,25, semillas 1 a 5. Tmax por bloque (la del bloque más caliente, en los dos modelos):
+- **Validación en HotSpot (J17, José; corrido con v1.0).** Con este rango de potencia el modelo ya no queda a 1 °C de HotSpot: el error medio por bloque es 1,9 °C en ami33 y 3,6 °C en ami49, donde la Tmax queda unos 5 °C por debajo (`docs/VALIDATION.md`, sección 6). Para ver si el peso térmico baja la Tmax **de verdad**, se pasaron por HotSpot los floorplans de peso 0 y 0,25, semillas 1 a 5. Tmax por bloque (la del bloque más caliente, en los dos modelos):
 
   | Benchmark | Tmax nuestra, peso 0 → 0,25 | Tmax HotSpot, peso 0 → 0,25 | Baja en los dos | Misma dirección |
   |---|---|---|---|---|

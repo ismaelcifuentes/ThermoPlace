@@ -7,7 +7,7 @@
 <div class="subtitle">Thermal-aware chip floorplanning with a B*-tree, simulated annealing and a fast grid thermal model, in C++17</div>
 
 <table class="meta">
-<tr><th>Team members</th><td><b>Ismael Xavier Cifuentes Carvajal</b> (team lead) · GitHub <code>ismaelcifuentes</code><br><b>Eimi Stefany Sevilla Flores</b> · GitHub <code>Stefy0oos</code><br><b>José Fernando Reinoso Hernandez</b> · GitHub <code>gato09sa</code></td></tr>
+<tr><th>Team members</th><td><b>Ismael Xavier Cifuentes Carvajal</b> (team lead) · GitHub <code>ismaelcifuentes</code><br><b>Eimi Stefany Sevilla Flores</b> · GitHub <code>Stefy0oos</code><br><b>José Fernando Reinoso Hernández</b> · GitHub <code>gato09sa</code></td></tr>
 <tr><th>GitHub repository</th><td><a href="https://github.com/ismaelcifuentes/ThermoPlace">https://github.com/ismaelcifuentes/ThermoPlace</a></td></tr>
 <tr><th>Version</th><td>Tag <code>v1.0</code> (commit <code>3a1ca55</code>, code freeze 24 November 2026); documentation up to pull request #46</td></tr>
 <tr><th>License</th><td>MIT (file <code>LICENSE</code> in the repository)</td></tr>

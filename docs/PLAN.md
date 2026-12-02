@@ -6,16 +6,16 @@
 |---|---|---|---|
 | 1 | **B\*-tree y empaquetado** (antes "Persona B") + **líder y dueño del repo** | **Ismael** | Es el núcleo del algoritmo y lo más difícil. El simulated annealing, el modelo térmico y el paper dependen de él. Si falla, no hay proyecto. Además el repo vive en su GitHub (I0). |
 | 2 | **Lector e integración** (antes "Persona A") | **Eimi** | Sin el lector no corre nada con chips reales, y sin integración no hay programa. Es quien revisa y hace merge de los Pull Requests. |
-| 3 | **Métricas, verificación y salidas** (antes "Persona C") | **Jose** | Es necesaria para medir y mostrar, pero es la parte más simple y más independiente: se prueba con floorplans hechos a mano. |
+| 3 | **Métricas, verificación y salidas** (antes "Persona C") | **José** | Es necesaria para medir y mostrar, pero es la parte más simple y más independiente: se prueba con floorplans hechos a mano. |
 
 Las tres partes se trabajan **en paralelo desde el minuto 1**. Los `.hpp` de `include/thermoplace/` ya definen qué recibe y qué devuelve cada función, y cada persona tiene sus propios tests.
 
 ## Hoy: revisión 1 (unas 4–5 horas de trabajo enfocado)
 
-| Hora | Ismael | Eimi | Jose |
+| Hora | Ismael | Eimi | José |
 |---|---|---|---|
 | antes | Instalar Git, compilador y Antigravity (`docs/ANTIGRAVITY.md`) | igual | igual |
-| 0:00–0:20 | **I0** crear repo, subir esqueleto, agregar a Eimi y Jose | **E0** pasar el zip a Ismael; luego clonar; **E1** ayudar a que todos compilen | Aceptar invitación, clonar, `build.bat`, leer manual |
+| 0:00–0:20 | **I0** crear repo, subir esqueleto, agregar a Eimi y José | **E0** pasar el zip a Ismael; luego clonar; **E1** ayudar a que todos compilen | Aceptar invitación, clonar, `build.bat`, leer manual |
 | 0:20–1:00 | **I1** Contour, **I2** buildInitial | **E2** parseMcncBlocks | **J1** computeMetrics, **J2** HPWL |
 | 1:00–2:30 | **I3** pack, **I5** swapBlocks | **E3** parseNets, **E4** loadBenchmark | **J3** validator, **J4** SVG, **J5** FLP |
 | 2:30–3:00 | **I4** isValid/toString → PR | PR propio + revisar PRs | PR |
@@ -29,7 +29,7 @@ Si alguien está trabado a las 2:00, avise al grupo **ya**; no lo dejen para el 
 
 Entrega final: **jueves 3 de diciembre de 2026**. Meta interna: **todo terminado el 25 de noviembre**, para dejar una semana de margen.
 
-| Semana | Fechas | Ismael | Eimi | Jose |
+| Semana | Fechas | Ismael | Eimi | José |
 |---|---|---|---|---|
 | 1 | 8–14 oct | **Revisión 1**: B\*-tree + contour (hecho), merge de PRs, PDF y video | Lector, integración, ami33, PDF | Métricas, validador, SVG/FLP, capturas |
 | 2 | 15–21 oct | `moveNode` (I7) + motor de **simulated annealing** (temperatura, enfriamiento, aceptación de Metropolis) | Opciones de línea de comandos para SA, salida CSV por corrida | Función de costo: área + α·HPWL normalizados; gráficas de convergencia |

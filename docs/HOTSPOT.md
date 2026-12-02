@@ -5,7 +5,7 @@ HotSpot es el simulador térmico detallado con el que validamos nuestro modelo r
 ## Versión probada
 
 - HotSpot **v7.0** (repositorio https://github.com/uvahotspot/HotSpot, commit `f18831e`, `git describe` = `v7.0-2-gf18831e`).
-- PC de Jose: Ubuntu 26.04 LTS (x86_64), gcc 15.2.0, GNU make.
+- PC de José: Ubuntu 26.04 LTS (x86_64), gcc 15.2.0, GNU make.
 - Se compila sin SuperLU (`SUPERLU = 0` en el `Makefile`, el valor por defecto), así que solo necesita `gcc`, `make` y la librería matemática (`-lm`).
 
 ## 1. Instalar las herramientas
@@ -56,7 +56,7 @@ Archivos que produce en `examples/example1/outputs/`:
 | `gcc.steady` | Temperatura de equilibrio de cada bloque (y de las capas del encapsulado), en **kelvin**. Es lo que usamos en J15. |
 | `gcc.ttrace` | Temperatura de cada bloque en cada paso de la traza de potencia (transitoria). No la usamos. |
 
-Resultado en la PC de Jose: `make` compila sin errores y `run.sh` termina con `Simulation complete.` Así empieza `gcc.steady`, una línea por elemento con el nombre y la temperatura en K, separados por tabulador:
+Resultado en la PC de José: `make` compila sin errores y `run.sh` termina con `Simulation complete.` Así empieza `gcc.steady`, una línea por elemento con el nombre y la temperatura en K, separados por tabulador:
 
 ```
 L2_left	324.35
