@@ -3,9 +3,11 @@
 **Thermal-aware floorplanning of chips with B\*-trees and simulated annealing (C++17).**
 
 Advanced Programming final project, Yachay Tech.
-Team: **Ismael Xavier Cifuentes Carvajal** (team lead), **Eimi Stefany Sevilla Flores**, **Jose Fernando Reinoso Hernandez**.
+Team: **Ismael Xavier Cifuentes Carvajal** (team lead), **Eimi Stefany Sevilla Flores**, **José Fernando Reinoso Hernandez**.
 
 Repository: https://github.com/ismaelcifuentes/ThermoPlace
+
+**Final report (PDF):** [docs/ThermoPlace_final_report.pdf](docs/ThermoPlace_final_report.pdf), with the project summary (Part I) and the full technical report (Part II).
 
 ## Motivation
 
@@ -30,32 +32,33 @@ does each degree of peak temperature cost in extra area?
    (Gauss-Seidel with over-relaxation on an N × N grid, week 4), put it into the SA
    cost and validate it against **HotSpot** using the exported `.flp` and `.ptrace`
    files (week 5, done).
-5. Measure scaling on GSRC n100–n300 (week 6, done) and write the final report (week 6).
+5. Measure scaling on GSRC n100–n300 (week 6, done) and write the final report (done, 2 Dec 2026).
 
-## Status (week 6, 25 Nov 2026, tag `v1.0`)
+## Status (final, 2 Dec 2026, code tag `v1.0`)
 
 | Component | Owner | Status |
 |---|---|---|
 | Data model (`Design`, `Block`, `Net`) | team | done |
 | Benchmark reader: MCNC (`.block`, `.nets`) and GSRC (`.hardblocks`, `.pl`, `.nets`) | Eimi | done |
 | B\*-tree + contour packing, `moveNode`, `moveSubtree` | Ismael | done |
-| Metrics (area, dead space, HPWL), outline check and overlap validator | Jose | done |
-| SVG picture (with fixed outline), HotSpot `.flp` and `.ptrace`, heat map | Jose | done |
+| Metrics (area, dead space, HPWL), outline check and overlap validator | José | done |
+| SVG picture (with fixed outline), HotSpot `.flp` and `.ptrace`, heat map | José | done |
 | Simulated annealing (Metropolis, geometric cooling, best feasible solution) | Ismael | done |
-| Cost: area, HPWL, outline penalty and peak temperature rise | Jose | done |
-| Command line, trace and runs CSV, convergence plot | Eimi, Jose | done |
-| Results table against published work (`docs/RESULTS.md`) | Eimi, Jose | done |
+| Cost: area, HPWL, outline penalty and peak temperature rise | José | done |
+| Command line, trace and runs CSV, convergence plot | Eimi, José | done |
+| Results table against published work (`docs/RESULTS.md`) | Eimi, José | done |
 | Grid thermal model, two-part package, warm-start evaluator | Ismael | done |
-| Synthetic power, thermal options (`--thermal`, `--thermal-weight`, ...) | Jose, Eimi | done |
-| Validation against HotSpot and package calibration (`docs/VALIDATION.md`) | Jose | done |
+| Synthetic power, thermal options (`--thermal`, `--thermal-weight`, ...) | José, Eimi | done |
+| Validation against HotSpot and package calibration (`docs/VALIDATION.md`) | José | done |
 | Pareto front area vs. Tmax (E13) | Eimi | done |
-| Power sensitivity, 0.1 to 10 W/mm² (E14), validation with uneven power (J17) | Eimi, Jose | done |
+| Power sensitivity, 0.1 to 10 W/mm² (E14), validation with uneven power (J17) | Eimi, José | done |
 | Method section (`docs/report/METHOD.md`), calibrated defaults, SOR factor from the conductances (I16) | Ismael | done |
 | GSRC n100–n300 scalability (E6), `--whitespace` outline for GSRC | Eimi | done |
 | Report: Introduction and Related work (`docs/report/`) | Eimi | done |
-| Report: Experiments, Results, final edition | team | in progress |
+| Report: Validation, Setup, Results, Conclusions; final PDF (`docs/ThermoPlace_final_report.pdf`) | team | done |
+| Tests of the HotSpot validation tools (`tools/test_j15_tools.sh`, no HotSpot needed) | José, Ismael | done |
 
-All 57 tests pass on `main` and on `v1.0`.
+All 57 tests pass on `main` and on `v1.0`, and so do the 9 checks of `bash tools/test_j15_tools.sh`.
 
 ### Results (v1.0)
 
@@ -186,9 +189,15 @@ src/                   implementations (one owner per file, see AGENTS.md)
 app/main.cpp           command line program
 tests/                 unit and integration tests
 benchmarks/            MCNC and GSRC benchmark files (see benchmarks/README.md)
-docs/                  per-person manuals, plan, weekly tasks (SEMANA*.md), RESULTS.md
+tools/                 validation against HotSpot and its tests (see tools/README.md)
+docs/                  final report PDF, report sections (docs/report/), figures, RESULTS.md, VALIDATION.md,
+                       per-person manuals, plan and weekly tasks (SEMANA*.md)
 results/               generated output (ignored by git)
 ```
+
+## License
+
+MIT, see [LICENSE](LICENSE). Copyright (c) 2026 Ismael Xavier Cifuentes Carvajal, Eimi Stefany Sevilla Flores and José Fernando Reinoso Hernandez.
 
 ## References
 

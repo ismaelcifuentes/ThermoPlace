@@ -37,7 +37,7 @@ The problem now reappears at the package level, with chiplets on an interposer. 
 9. A. Sridhar, A. Vincenzi, M. Ruggiero, T. Brunschwiler and D. Atienza, "3D-ICE: Fast compact transient thermal modeling for 3D ICs with inter-tier liquid cooling," in *Proc. ICCAD*, 2010, pp. 463–470, doi:10.1109/ICCAD.2010.5653749.
 10. L. Xiao, S. Sinha, J. Xu and E. F. Y. Young, "Fixed-outline thermal-aware 3D floorplanning," in *Proc. 15th Asia and South Pacific Design Automation Conf. (ASP-DAC)*, 2010, pp. 561–567, doi:10.1109/ASPDAC.2010.5419822.
 11. Y. Duan, X. Liu, Z. Yu, H. Wu, L. Shao and X. Zhu, "RLPlanner: Reinforcement learning based floorplanning for chiplets with fast thermal analysis," arXiv:2312.16895, 2023.
-12. K. Sankaranarayanan, S. Velusamy, M. Stan and K. Skadron, "A case for thermal-aware floorplanning at the microarchitectural level," *J. Instruction-Level Parallelism*, vol. 7, 2005. [CHECK volume and pages]
+12. K. Sankaranarayanan, S. Velusamy, M. Stan and K. Skadron, "A case for thermal-aware floorplanning at the microarchitectural level," *J. Instruction-Level Parallelism*, vol. 7, 2005.
 13. W.-L. Hung, Y. Xie, N. Vijaykrishnan, C. Addo-Quaye, T. Theocharides and M. J. Irwin, "Thermal-aware floorplanning using genetic algorithms," in *Proc. 6th Int. Symp. Quality Electronic Design (ISQED)*, 2005, pp. 634–639, doi:10.1109/ISQED.2005.122.
 14. Y. Han and I. Koren, "Simulated annealing based temperature aware floorplanning," *J. Low Power Electronics*, vol. 3, no. 2, pp. 141–155, 2007, doi:10.1166/jolpe.2007.128.
 15. J. Cong, J. Wei and Y. Zhang, "A thermal-driven floorplanning algorithm for 3D ICs," in *Proc. ICCAD*, 2004, pp. 306–313, doi:10.1109/ICCAD.2004.1382591.

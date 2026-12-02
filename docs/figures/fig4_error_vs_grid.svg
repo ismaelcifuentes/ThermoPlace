@@ -726,7 +726,7 @@ L 472.583945 83.498219
    </g>
   </g>
   <g id="text_35">
-   <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #0b0b0b" x="10.938125" y="17.837812" transform="rotate(-0 10.938125 17.837812)">A 16 × 16 grid is enough: same 0.53 °C error as 64 × 64, 60–75× faster</text>
+   <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #0b0b0b" x="10.938125" y="17.837812" transform="rotate(-0 10.938125 17.837812)">A 16 × 16 grid is enough: same 0.53 °C error as 64 × 64, 64–75× faster</text>
   </g>
   <g id="text_36">
    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52514e" x="10.938125" y="327.168" transform="rotate(-0 10.938125 327.168)">v1.0; best SA floorplans of ami33 and ami49, seeds 1–5; power 0.5–2 W/mm²; h = 1.4·10⁵ W/(m²·K), R = 0.20 K/W; HotSpot v7.0 block mode</text>

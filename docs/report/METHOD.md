@@ -132,9 +132,9 @@ ThermoPlace is written in C++17 with the standard library only, and builds with 
 | `Contour`, `BStarTree` | Representation, packing, moves | Ismael |
 | `Annealer` | Simulated annealing | Ismael |
 | `Thermal` | Power grid, thermal solver, package model, warm-start evaluator | Ismael |
-| `tools/` | HotSpot validation: gap filling, calibration sweep, comparison script | Jose |
-| `Metrics`, `Validator`, `Cost` | Area, HPWL, overlap check, cost function | Jose |
-| `Exporters`, `Power` | SVG, HotSpot `.flp`/`.ptrace`, heat map, synthetic power | Jose |
+| `tools/` | HotSpot validation: gap filling, calibration sweep, comparison script | José |
+| `Metrics`, `Validator`, `Cost` | Area, HPWL, overlap check, cost function | José |
+| `Exporters`, `Power` | SVG, HotSpot `.flp`/`.ptrace`, heat map, synthetic power | José |
 | `Report`, `app/main.cpp` | CSV reports and command-line program | Eimi |
 
 The interfaces are checked by 57 unit and integration tests written without an external framework. Every floorplan reported in the results also passes an independent overlap validator.

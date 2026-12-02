@@ -1,6 +1,6 @@
-# 5. Experimental setup (draft — Jose)
+# 5. Experimental setup (draft — José)
 
-> Section 5 of the final report. Everything was run with the tag `v1.0` (commit `3a1ca55`). The raw tables are in `docs/RESULTS.md` (Eimi) and `docs/VALIDATION.md` (Jose).
+> Section 5 of the final report. Everything was run with the tag `v1.0` (commit `3a1ca55`). The raw tables are in `docs/RESULTS.md` (Eimi) and `docs/VALIDATION.md` (José).
 
 ## 5.1 Benchmarks
 
@@ -10,7 +10,7 @@ We use two MCNC benchmarks with a fixed outline and three GSRC benchmarks withou
 |---|---|---|---|---|---|---|
 | ami33 | 33 | 40 | 121 | 1.156 mm² | 1326 × 1205 | 27.6 % |
 | ami49 | 49 | 22 | 396 | 35.45 mm² | 5336 × 7673 | 13.4 % |
-| n100 | 100 | 334 | 885 | 0.180 mm² | none (15 % in one run) | — |
+| n100 | 100 | 334 | 885 | 0.180 mm² | none (15 % in one run) | 15 % in that run |
 | n200 | 200 | 564 | 1585 | 0.176 mm² | none | — |
 | n300 | 300 | 569 | 1893 | 0.273 mm² | none | — |
 
@@ -75,7 +75,7 @@ Tables give the mean over the 5 seeds and, where useful, the best seed. The best
 
 ## 5.6 Machines and reproducibility
 
-ThermoPlace is single-threaded C++17, built with `g++ -O2` and no external libraries. The results of Section 6 were run on a Windows 11 PC with MinGW g++ (Eimi), and the validation of Section 4 on an Intel Core i5-10210U (1.6 GHz) laptop with Ubuntu 26.04 and g++ 15.2 (Jose), with HotSpot v7.0. All random numbers come from `std::mt19937`, so the same seed gives the same floorplan on both machines; only the running times depend on the machine.
+ThermoPlace is single-threaded C++17, built with `g++ -O2` and no external libraries. The results of Section 6 were run on a Windows 11 PC with MinGW g++ (Eimi), and the validation of Section 4 on an Intel Core i5-10210U (1.6 GHz) laptop with Ubuntu 26.04 and g++ 15.2 (José), with HotSpot v7.0. All random numbers come from `std::mt19937`, so the same seed gives the same floorplan on both machines; only the running times depend on the machine.
 
 All results come from the tag `v1.0` of the repository. To repeat any of them:
 
