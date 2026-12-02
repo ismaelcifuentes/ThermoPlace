@@ -3,7 +3,7 @@
 **Thermal-aware floorplanning of chips with B\*-trees and simulated annealing (C++17).**
 
 Advanced Programming final project, Yachay Tech.
-Team: **Ismael Xavier Cifuentes Carvajal** (team lead), **Eimi Stefany Sevilla Flores**, **José Fernando Reinoso Hernandez**.
+Team: **Ismael Xavier Cifuentes Carvajal** (team lead), **Eimi Stefany Sevilla Flores**, **José Fernando Reinoso Hernández**.
 
 Repository: https://github.com/ismaelcifuentes/ThermoPlace
 
@@ -197,7 +197,7 @@ results/               generated output (ignored by git)
 
 ## License
 
-MIT, see [LICENSE](LICENSE). Copyright (c) 2026 Ismael Xavier Cifuentes Carvajal, Eimi Stefany Sevilla Flores and José Fernando Reinoso Hernandez.
+MIT, see [LICENSE](LICENSE). Copyright (c) 2026 Ismael Xavier Cifuentes Carvajal, Eimi Stefany Sevilla Flores and José Fernando Reinoso Hernández.
 
 ## References
 

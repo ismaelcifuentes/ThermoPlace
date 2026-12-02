@@ -9,7 +9,7 @@
 | `src/Parser.cpp` | Leer los benchmarks MCNC (y GSRC como extra) |
 | `app/main.cpp` | Integración y búsqueda aleatoria para la demo (tarea E7) |
 | `README.md` | Mantener la tabla de estado y los resultados |
-| GitHub | Integrar los Pull Requests de Ismael y Jose (el repo lo crea Ismael) |
+| GitHub | Integrar los Pull Requests de Ismael y José (el repo lo crea Ismael) |
 | `docs/REVISION1.md` | Coordinar el PDF y los videos |
 
 **No toques** los `.hpp` ni los tests sin acordarlo con el grupo.
@@ -118,7 +118,7 @@ Prueba: `build\thermoplace_tests.exe eimi` → `parser: 6/6 PASS`
 
 ## E5. Integración (cuando lleguen los Pull Requests)
 
-1. En GitHub revisa el PR de Ismael y el de Jose: que **solo** cambien sus archivos.
+1. En GitHub revisa el PR de Ismael y el de José: que **solo** cambien sus archivos.
 2. Haz merge a `main`, luego `git pull`, `build.bat` y `build\thermoplace_tests.exe core`.
 3. Corre la demo:
 
@@ -176,7 +176,7 @@ Como integras, tú misma haces merge de tu PR después de pasar los tests.
 
 - [ ] Invitación aceptada y repo clonado desde GitHub
 - [ ] `build\thermoplace_tests.exe eimi` → `6/6`
-- [ ] PRs de Ismael y Jose integrados; `thermoplace_tests core` pasa completo
+- [ ] PRs de Ismael y José integrados; `thermoplace_tests core` pasa completo
 - [ ] `results\ami33_initial.svg` y `results\ami33_best.svg` generados
 - [ ] README actualizado con el estado y los números
 

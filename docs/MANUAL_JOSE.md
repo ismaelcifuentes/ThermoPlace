@@ -1,4 +1,4 @@
-# Manual de Jose: métricas, verificación y salidas
+# Manual de José: métricas, verificación y salidas
 
 **Prioridad 3 de 3.** Tu parte convierte el floorplan en algo que se puede **medir, verificar y mostrar**: área, espacio muerto, longitud de cable, la imagen SVG del video y el archivo para HotSpot. Es la parte más independiente: tus tests usan floorplans hechos a mano, así que no esperas a nadie.
 
@@ -141,4 +141,4 @@ Después abre un Pull Request hacia `main` y avisa a Eimi.
 
 ## Si usas Antigravity
 
-> Soy Jose. Lee `AGENTS.md` y `docs/MANUAL_JOSE.md`. Ayúdame con la tarea J1. Solo puedes editar `src/Metrics.cpp`, `src/Validator.cpp`, `src/Exporters.cpp` y `src/Power.cpp`. Explícame cada paso antes de escribir el código y al final ejecuta `build.bat` y `build\thermoplace_tests.exe jose`.
+> Soy José. Lee `AGENTS.md` y `docs/MANUAL_JOSE.md`. Ayúdame con la tarea J1. Solo puedes editar `src/Metrics.cpp`, `src/Validator.cpp`, `src/Exporters.cpp` y `src/Power.cpp`. Explícame cada paso antes de escribir el código y al final ejecuta `build.bat` y `build\thermoplace_tests.exe jose`.

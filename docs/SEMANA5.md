@@ -7,7 +7,7 @@ Antes de empezar, la semana 4 debe estar en `main` (J7, J12, J13, E11).
 | Persona | Tareas | Archivos | Prueba |
 |---|---|---|---|
 | **Ismael** | I12 evaluador con arranque en caliente, I13 el die es el outline, I14 temperatura por bloque (hecho) | `src/Thermal.cpp` | `thermoplace_tests thermal_sa` (3/3) |
-| **Jose** | J14 costo con término térmico, J15 validación contra HotSpot | `src/Cost.cpp`, `docs/VALIDATION.md` (nuevo) | `thermoplace_tests cost_thermal` |
+| **José** | J14 costo con término térmico, J15 validación contra HotSpot | `src/Cost.cpp`, `docs/VALIDATION.md` (nuevo) | `thermoplace_tests cost_thermal` |
 | **Eimi** | E12 opciones `--thermal-weight`, `--heat-sink-h` y CSV de temperaturas; E13 frente de Pareto | `app/main.cpp`, `docs/RESULTS.md` | correr el programa |
 
 ## Ismael (hecho)
@@ -29,7 +29,7 @@ Prueba de concepto (3 semillas, `--outline-weight 5`, potencia de 0,5–2 W/mm²
 
 Bajar la temperatura cuesta área, que es justo lo que muestra un frente de Pareto. Con peso 2 el chip ya no cabe en el outline, así que el barrido útil está entre 0 y 1.
 
-## Jose
+## José
 
 ### J14. Costo con término térmico (15 min) — `src/Cost.cpp`
 
@@ -48,11 +48,11 @@ Es la pregunta de investigación: **¿qué tan simple puede ser el modelo sin pe
 
 ## Eimi
 
-### E12. Opciones nuevas (1 h) — `app/main.cpp`, cuando Jose una J14
+### E12. Opciones nuevas (1 h) — `app/main.cpp`, cuando José una J14
 
 - `--thermal-weight W` (requiere `--thermal`): crea un `ThermalEvaluator` con grilla 16 y tolerancia 10⁻³. Usa `norm.tempRise = Tmax_inicial − ambiente` y, en el lambda de costo, la versión de `computeCost` con `tempRise`.
-- `--heat-sink-h H`: cambia `ThermalParams::heatSinkH` (para la calibración de Jose).
-- Con `--thermal`, escribe también `<bench>_best_temps.csv` con `name,temp_c` usando `blockTemperatures` (lo usa Jose en J15).
+- `--heat-sink-h H`: cambia `ThermalParams::heatSinkH` (para la calibración de José).
+- Con `--thermal`, escribe también `<bench>_best_temps.csv` con `name,temp_c` usando `blockTemperatures` (lo usa José en J15).
 
 ### E13. Frente de Pareto área vs. Tmax (1 día) — `docs/RESULTS.md`
 

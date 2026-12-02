@@ -21,7 +21,7 @@ Lo que pide el curso:
 
 **Title:** ThermoPlace: Thermal-Aware Floorplanning of Chips with B\*-Trees
 
-**Team members:** Ismael Xavier Cifuentes Carvajal, Eimi Stefany Sevilla Flores, Jose Fernando Reinoso Hernandez
+**Team members:** Ismael Xavier Cifuentes Carvajal, Eimi Stefany Sevilla Flores, José Fernando Reinoso Hernández
 
 **GitHub repository:** https://github.com/ismaelcifuentes/ThermoPlace
 
@@ -53,7 +53,7 @@ Cada uno graba **su propio** video. Todos cubren el proyecto completo y cada uno
 |---|---|---|
 | 0:00–0:40 | Problema | *"Heat is one of the main limits in chip design today, and chiplets make it worse. A floorplanner decides where each block goes."* |
 | 0:40–1:40 | Enfoque | *"We represent the floorplan with a B\*-tree: the left child goes to the right of its parent, the right child goes on top. We will optimize it with simulated annealing and add a thermal model validated against HotSpot."* |
-| 1:40–3:40 | **Tu parte + demo** | Ismael: el árbol y `pack` (muestra tu diagrama). Eimi: el lector y la integración (muestra la terminal leyendo ami33). Jose: métricas, validador y SVG (muestra el antes y después). |
+| 1:40–3:40 | **Tu parte + demo** | Ismael: el árbol y `pack` (muestra tu diagrama). Eimi: el lector y la integración (muestra la terminal leyendo ami33). José: métricas, validador y SVG (muestra el antes y después). |
 | 3:40–4:30 | Resultados | Muestra el SVG inicial y el final y los números de espacio muerto; muestra los tests pasando. |
 | 4:30–5:00 | Próximos pasos | *"Next: simulated annealing, the thermal grid model, and a short paper comparing with published results."* |
 

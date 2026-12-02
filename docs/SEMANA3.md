@@ -6,7 +6,7 @@
 |---|---|---|---|
 | **Ismael** | I9 mejor solución factible, I10 `moveSubtree` (ya en el PR `ismael/sa-tuning`) | `src/Annealer.cpp`, `src/BStarTree.cpp` | `thermoplace_tests ismael` (19/19) |
 | **Eimi** | E8b opciones nuevas, E10 tabla de resultados | `app/main.cpp`, `docs/RESULTS.md` (nuevo) | correr el programa |
-| **Jose** | J10 figuras finales y revisión de HPWL | `results/` (no se sube), `docs/RESULTS.md` | revisar SVG |
+| **José** | J10 figuras finales y revisión de HPWL | `results/` (no se sube), `docs/RESULTS.md` | revisar SVG |
 
 ## Ismael (hecho, en revisión)
 
@@ -44,7 +44,7 @@ build\thermoplace.exe benchmarks\mcnc\ami33.block --sa --outline-weight 5 --cool
 
 Todo queda en `results\runs.csv`. En `docs/RESULTS.md` pon una tabla con media y mejor valor de espacio muerto, HPWL, cuántas veces cabe y el tiempo, por método. Agrega una fila con el resultado **publicado** del B\*-tree original (Chang et al., DAC 2000) y del Fast-SA (Chen y Chang, TCAD 2006) para ami33 y ami49, **copiando el valor y la tabla del paper de donde sale**.
 
-## Jose
+## José
 
 ### J10. Figuras finales y revisión de HPWL (1 h)
 

@@ -7,7 +7,7 @@ Empezamos con una semana de atraso. Por eso se recortó el plan (ver `docs/PLAN.
 | Persona | Tareas | Archivos | Prueba |
 |---|---|---|---|
 | **Ismael** | I11 modelo térmico (hecho, en este PR) | `src/Thermal.cpp` | `thermoplace_tests thermal` (6/6) |
-| **Jose** | J7 potencia + `.ptrace` + CSV, J12 mapa de calor SVG, J13 instalar HotSpot | `src/Power.cpp`, `src/Exporters.cpp`, `docs/HOTSPOT.md` (nuevo) | `thermoplace_tests jose` |
+| **José** | J7 potencia + `.ptrace` + CSV, J12 mapa de calor SVG, J13 instalar HotSpot | `src/Power.cpp`, `src/Exporters.cpp`, `docs/HOTSPOT.md` (nuevo) | `thermoplace_tests jose` |
 | **Eimi** | E11 columna `max_temp_c`, opción `--thermal` | `src/Report.cpp`, `app/main.cpp` | `thermoplace_tests eimi` |
 
 Contrato nuevo: `include/thermoplace/Thermal.hpp`. También cambiaron `Exporters.hpp` (`exportThermalSVG`) y `Report.hpp` (`maxTempC`).
@@ -28,7 +28,7 @@ Prueba rápida (ami33 y ami49 después de SA, potencia de 0,5 a 2 W/mm², semill
 
 Una grilla de 16 ya da casi lo mismo que una de 32: dato útil para la semana 5, cuando la temperatura entre al SA y se calcule miles de veces.
 
-## Jose
+## José
 
 ### J7. Potencia sintética, `.ptrace` y CSV (40 min) — ya estaba en `MANUAL_JOSE.md`
 
@@ -54,10 +54,10 @@ HotSpot (https://github.com/uvahotspot/HotSpot) se compila con `make` en Linux. 
 
 `RunRecord` tiene un campo nuevo, `maxTempC`. Escríbelo al final de cada línea y agrega `,max_temp_c` al encabezado (el test `report` ya lo espera). Un `runs.csv` viejo tiene una columna menos: empieza uno nuevo.
 
-### E11b. Opción `--thermal` (1 h) — `app/main.cpp`, cuando Jose una J7
+### E11b. Opción `--thermal` (1 h) — `app/main.cpp`, cuando José una J7
 
 - Opciones nuevas: `--thermal`, `--power-seed N` (1), `--grid N` (32).
-- Con `--thermal`: después de cargar el benchmark, `assignSyntheticPower(d, powerSeed, 0.5e-6, 2e-6)`. Calcula `solveThermal` del floorplan inicial y del final, e imprime `Tmax` y `Tavg` de cada uno. Guarda `maxTempC` en el `runs.csv`, y escribe `<bench>_best.ptrace`, `<bench>_best.csv` y `<bench>_thermal.svg` (este último cuando Jose una J12).
+- Con `--thermal`: después de cargar el benchmark, `assignSyntheticPower(d, powerSeed, 0.5e-6, 2e-6)`. Calcula `solveThermal` del floorplan inicial y del final, e imprime `Tmax` y `Tavg` de cada uno. Guarda `maxTempC` en el `runs.csv`, y escribe `<bench>_best.ptrace`, `<bench>_best.csv` y `<bench>_thermal.svg` (este último cuando José una J12).
 - Ejemplo: `build\thermoplace.exe benchmarks\mcnc\ami33.block --sa --outline-weight 5 --thermal --seed 1`
 
 ## Cierre de la semana (martes 10)

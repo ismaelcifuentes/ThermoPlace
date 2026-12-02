@@ -1,6 +1,6 @@
 # Instalar y configurar el entorno (Windows): Git, compilador y Antigravity IDE
 
-Los tres hacen las secciones 1 a 4. Ismael hace después la tarea I0 de su manual (crear el repo), y Eimi y Jose siguen con la sección 5 (clonar). Tiempo total: unos 30–40 minutos, casi todo descargas.
+Los tres hacen las secciones 1 a 4. Ismael hace después la tarea I0 de su manual (crear el repo), y Eimi y José siguen con la sección 5 (clonar). Tiempo total: unos 30–40 minutos, casi todo descargas.
 
 > **Importante:** Google tiene dos productos con nombre parecido. **Antigravity 2.0** es una app solo de agentes, **sin editor de código**. Nosotros usamos el **Antigravity IDE** (el editor con agente, basado en VS Code). Descarguen ese.
 
@@ -68,7 +68,7 @@ Si alguien no tiene cuenta: https://github.com/signup. Pásenle su **usuario** a
 5. **Terminal por defecto en cmd**, para que los comandos de los manuales funcionen tal cual: **Ctrl+Shift+P** → escriban `Terminal: Select Default Profile` → **Command Prompt**.
 6. **Avisos de actualización:** si Antigravity ofrece actualizar o pasar a *Antigravity 2.0*, elijan **mantener el IDE**. Hay reportes de que la actualización reemplazó el IDE por la app sin editor.
 
-## 5. Clonar el repo (Eimi y Jose, cuando Ismael termine I0)
+## 5. Clonar el repo (Eimi y José, cuando Ismael termine I0)
 
 1. Acepten la invitación de colaborador que GitHub les manda por correo.
 2. En Antigravity: **Ctrl+Shift+P** → `Git: Clone` → peguen `https://github.com/ismaelcifuentes/ThermoPlace.git` → elijan la carpeta `PROYECTO` → **Open** cuando pregunte si abrir el repo.

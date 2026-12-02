@@ -7,7 +7,7 @@
 3. **Los tests no se tocan** para que pasen. Si crees que un test está mal, avisa.
 4. **Cada persona trabaja en su rama** y entra a `main` con un Pull Request. El repo es de Ismael (líder); Eimi revisa y hace los merge.
 
-## Primera vez (Eimi y Jose; Ismael ya lo tiene desde la tarea I0)
+## Primera vez (Eimi y José; Ismael ya lo tiene desde la tarea I0)
 
 Paso a paso con Antigravity en `docs/ANTIGRAVITY.md`, sección 5. Por terminal sería:
 
