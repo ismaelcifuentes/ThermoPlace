@@ -4,11 +4,11 @@ Todas corridas con la etiqueta `v1.0`. Cada figura está en PNG (diapositivas) y
 
 | Archivo | Figura (`docs/report/OUTLINE.md`) | Qué muestra | Autor |
 |---|---|---|---|
-| `fig3_ami33_floorplan_heatmap` | 3 | ami33 con peso térmico 0,25: el floorplan coloreado por densidad de potencia y su mapa de temperatura, lado a lado. El pico (80,1 °C) cae sobre el bloque más denso, bk1 | Jose |
-| `fig3b_ami33_thermal_weight` | (extra, diapositiva 10) | ami33 con peso 0 y 0,25, con la misma escala de color: el pico baja de 84,2 a 80,1 °C; HotSpot confirma −3,7 °C de media en 5 semillas | Jose |
-| `fig4_error_vs_grid` | 4 | Error contra HotSpot y tiempo de cálculo según la grilla: 16 × 16 tiene el mismo error que 64 × 64 (0,53 °C) y es 60–75 veces más rápida | Jose |
-| `fig6_ami33_convergence` | 6 | Convergencia del SA en ami33 (semilla 1): el mejor costo baja de 2,42 a 0,34 en 180 temperaturas | Jose |
-| `demo_ami33_run.png` / `.gif` | demo (plan B) | Salida del programa en ami33 con peso 0,25. El GIF muestra las líneas como aparecen en la corrida real | Jose |
+| `fig3_ami33_floorplan_heatmap` | 3 | ami33 con peso térmico 0,25: el floorplan coloreado por densidad de potencia y su mapa de temperatura, lado a lado. El pico (80,1 °C) cae sobre el bloque más denso, bk1 | José |
+| `fig3b_ami33_thermal_weight` | (extra, diapositiva 10) | ami33 con peso 0 y 0,25, con la misma escala de color: el pico baja de 84,2 a 80,1 °C; HotSpot confirma −3,7 °C de media en 5 semillas | José |
+| `fig4_error_vs_grid` | 4 | Error contra HotSpot y tiempo de cálculo según la grilla: 16 × 16 tiene el mismo error que 64 × 64 (0,53 °C) y es 64–75 veces más rápida | José |
+| `fig6_ami33_convergence` | 6 | Convergencia del SA en ami33 (semilla 1): el mejor costo baja de 2,42 a 0,34 en 180 temperaturas | José |
+| `demo_ami33_run.png` / `.gif` | demo (plan B) | Salida del programa en ami33 con peso 0,25. El GIF muestra las líneas como aparecen en la corrida real | José |
 | `pareto_e13` | 5 | Frente de Pareto área vs. Tmax (E13, 0,5 a 2 W/mm²): en ami33 el peso térmico 1 baja la Tmax 1,4 °C con 10 puntos más de espacio muerto; en ami49 la Tmax no se mueve (±0,4 °C), porque su outline deja solo 13,4 % libre | Eimi |
 | `gsrc_time` | 7 | Tiempo medio del SA en GSRC sin outline: 7,8 s (n100), 52,5 s (n200) y 155 s (n300), crece como n^2,7 | Eimi |
 

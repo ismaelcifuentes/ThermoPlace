@@ -42,9 +42,11 @@ Se probaron todos los pares de `heatSinkH` de 10⁴ a 10⁷ (20 valores por déc
 |---|---|---|---|---|---|
 | **Conjunta (la elegida)** | 1,41·10⁵ | 0,20 | 0,39 | 0,58 | **0,49** |
 | Conjunta, redondeada (por defecto en v1.0) | **1,4·10⁵** | **0,20** | 0,45 | 0,60 | 0,53 |
-| Solo ami33 | 1,78·10⁵ | 0,90 | 0,13 | — | — |
-| Solo ami49 | 1,26·10⁵ | 0,18 | — | 0,54 | — |
+| Solo ami33 | 1,78·10⁵ | 0,90 | 0,13 | 34,02 | 17,08 |
+| Solo ami49 | 1,26·10⁵ | 0,18 | 1,22 | 0,54 | 0,88 |
 | Valores provisionales de I15 | 1,12·10⁵ | 0,28 | 2,38 | 6,50 | 4,44 |
+
+Los cruces de las filas "Solo" (el par de un benchmark aplicado al otro) se midieron el 2 de diciembre con `J15_OUT=build/j15_ami33only bash tools/run_j15.sh validate 1.78e5 0.90` y `J15_OUT=build/j15_ami49only bash tools/run_j15.sh validate 1.26e5 0.18` (grilla 32): el par de ami33 se equivoca 34,02 °C en ami49, y el de ami49, 1,22 °C en ami33 (16,3 % de la subida). Cada calibración solo sirve para su benchmark.
 
 Para cada `heatSinkH`, el mejor `packageR` y su MAE conjunto (grilla 32):
 

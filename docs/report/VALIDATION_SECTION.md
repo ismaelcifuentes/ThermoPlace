@@ -1,6 +1,6 @@
 # 4. Validation against HotSpot (draft — Ismael)
 
-> Section 4 of the final report. All numbers were run with the tag `v1.0` and come from `docs/VALIDATION.md` (Jose, J15 and J17), where the commands to repeat them are.
+> Section 4 of the final report. All numbers were run with the tag `v1.0` and come from `docs/VALIDATION.md` (José, J15 and J17), where the commands to repeat them are.
 
 A fast thermal model is only useful inside the optimizer if it ranks floorplans the way a trusted simulator would. We therefore compare our grid model with HotSpot v7.0 [HotSpot], the reference simulator of most academic thermal-aware floorplanners, and ask three questions: how close the two are, how fine the grid has to be, and whether a floorplan that our model calls cooler is also cooler in HotSpot.
 
@@ -21,12 +21,12 @@ Our first model had only *h*, and no single value fitted both benchmarks: the be
 |---|---|---|---|---|---|
 | Best joint pair | 1.41·10⁵ | 0.20 | 0.39 | 0.58 | 0.49 |
 | **Rounded (default in `v1.0`)** | **1.4·10⁵** | **0.20** | **0.45** | **0.60** | **0.53** |
-| ami33 only | 1.78·10⁵ | 0.90 | 0.13 | — | — |
-| ami49 only | 1.26·10⁵ | 0.18 | — | 0.54 | — |
+| ami33 only | 1.78·10⁵ | 0.90 | 0.13 | 34.02 | 17.08 |
+| ami49 only | 1.26·10⁵ | 0.18 | 1.22 | 0.54 | 0.88 |
 
 *Table 4.1. Package calibration against HotSpot (grid 32 × 32).*
 
-The minimum is clear in *h*: a 10 % change raises the error little, a factor of 2 raises it to 1.2–2 °C.
+The minimum is clear in *h*: a 10 % change raises the error little, a factor of 2 raises it to 1.2–2 °C. A pair fitted to one benchmark alone does not transfer to the other: the ami33 pair is off by 34.0 °C on ami49, and the ami49 pair by 1.2 °C on ami33 (16 % of its temperature rise). Only the joint pair fits both.
 
 ## 4.3 How fine must the grid be?
 

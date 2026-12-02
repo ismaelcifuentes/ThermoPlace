@@ -1,4 +1,4 @@
-# 6. Results (draft: Eimi 6.1, 6.2, 6.4; Jose 6.3 in `RESULTS_63.md`)
+# 6. Results (draft: Eimi 6.1, 6.2, 6.4; José 6.3 in `RESULTS_63.md`)
 
 > Draft of the *Results* section of the final report. Every number comes from `docs/RESULTS.md` (runs with the tag `v1.0`) or `docs/VALIDATION.md`. Runs use seeds 1 to 5 and `--alpha 0.5`; the setup is in Section 5. Times are from one Windows 11 PC (MinGW g++ -O2) and only matter relative to each other.
 
@@ -66,7 +66,7 @@ To measure what each degree costs, we ran SA with thermal weights w = 0, 0.25, 0
 
 ## 6.3 Power sensitivity
 
-Written by Jose in `docs/report/RESULTS_63.md` (E14 and J17); Ismael merges it here. Its table becomes Table 6.4, so the GSRC table below is Table 6.5.
+Written by José in `docs/report/RESULTS_63.md` (E14 and J17); Ismael merges it here. Its table becomes Table 6.4, so the GSRC table below is Table 6.5.
 
 ## 6.4 Scalability
 

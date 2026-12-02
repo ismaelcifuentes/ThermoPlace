@@ -10,13 +10,13 @@
 |---|---|---|---|---|---|
 | — | Title, authors, **Abstract** | `ABSTRACT.md` | Ismael | por hacer (29 nov) | ~200 palabras: problema, método, 3 resultados con número |
 | 1 | **Introduction** | `INTRODUCTION.md` | Eimi | listo (#42, #43) | Actualizar contribuciones 2–4 con los números de `v1.0`; completar el punto 4 (GSRC) |
-| 2 | **Related work** | `RELATED_WORK.md` | Eimi | listo salvo la ref. [12] | Revisar la referencia [12] marcada `[CHECK]` |
+| 2 | **Related work** | `RELATED_WORK.md` | Eimi | listo (ref. [12] verificada en dblp) | Revisar la referencia [12] marcada `[CHECK]` |
 | 3 | **Method** | `METHOD.md` §1–6 y §8 | Ismael | listo | §8 (Implementation) pasa a ser 3.7 |
-| 4 | **Validation against HotSpot** | `VALIDATION_SECTION.md` | Ismael (con números de Jose) | listo (#39) | Sale de `METHOD.md` §7 + `VALIDATION.md` con `v1.0`: calibración (h, R), error por grilla, potencia desigual, J17 |
-| 5 | **Experimental setup** | `SETUP.md` | Jose | listo (#40) | Benchmarks y outlines (MCNC; GSRC 15 %), potencia (seed, rangos), parámetros de SA, métricas, máquina y tiempos, comandos y `v1.0` |
+| 4 | **Validation against HotSpot** | `VALIDATION_SECTION.md` | Ismael (con números de José) | listo (#39) | Sale de `METHOD.md` §7 + `VALIDATION.md` con `v1.0`: calibración (h, R), error por grilla, potencia desigual, J17 |
+| 5 | **Experimental setup** | `SETUP.md` | José | listo (#40) | Benchmarks y outlines (MCNC; GSRC 15 %), potencia (seed, rangos), parámetros de SA, métricas, máquina y tiempos, comandos y `v1.0` |
 | 6.1 | **Results: area and wirelength** | `RESULTS_SECTION.md` | Eimi | listo (#41) | E10: aleatorio vs SA vs SA largo; publicados [B\*-tree, Fast-SA]; **ablación** penalización cuadrática vs lineal |
 | 6.2 | **Results: area–temperature trade-off** | `RESULTS_SECTION.md` | Eimi | listo (#41) | E13 con `v1.0`: tabla + figura de Pareto; base del paquete vs parte que depende de la colocación |
-| 6.3 | **Results: power sensitivity** | `RESULTS_63.md` (se junta al armar el PDF) | Jose | listo (#40, #44) | E14 + J17: el peso térmico baja la Tmax también en HotSpot (ami33); límite en ami49 |
+| 6.3 | **Results: power sensitivity** | `RESULTS_63.md` (se junta al armar el PDF) | José | listo (#40, #44) | E14 + J17: el peso térmico baja la Tmax también en HotSpot (ami33); límite en ami49 |
 | 6.4 | **Results: scalability** | `RESULTS_SECTION.md` | Eimi | listo (#41) | E6: tiempo vs n (≈ n^2,7), espacio muerto, n100 al 15 % |
 | 7 | **Conclusions and limitations** | `CONCLUSIONS.md` | Ismael | listo (#39, #43, #45) | Respuesta a la pregunta de investigación, límites, trabajo futuro (contorno O(n), Fast-SA, potencia real) |
 | — | **References** | (al juntar) | Eimi | por hacer (28 nov – 2 dic) | Una sola numeración para todo el informe, estilo IEEE |
@@ -28,17 +28,17 @@
 |---|---|---|---|
 | 1 | El ciclo del método: B\*-tree → empaquetado → costo → SA | 3 | Ismael |
 | 2 | Ejemplo de B\*-tree y su floorplan (el diagrama del video de la parte 1) | 3 | Ismael |
-| 3 | Floorplan final de ami33 y su mapa de calor, lado a lado | 3 o 6 | Jose |
-| 4 | Error contra HotSpot según el tamaño de la grilla | 4 | Jose |
+| 3 | Floorplan final de ami33 y su mapa de calor, lado a lado | 3 o 6 | José |
+| 4 | Error contra HotSpot según el tamaño de la grilla | 4 | José |
 | 5 | Frente de Pareto área vs. Tmax (`docs/figures/pareto_e13.svg` con `v1.0`) | 6.2 | Eimi |
-| 6 | Curva de convergencia del SA (ami33) | 5 o 6.1 | Jose |
+| 6 | Curva de convergencia del SA (ami33) | 5 o 6.1 | José |
 | 7 | Tiempo de ejecución vs número de bloques (GSRC) | 6.4 | Eimi |
 
 Las figuras van en `docs/figures/` (SVG o PNG), con un título que diga el resultado, no solo el tema.
 
 ## Calendario
 
-| Fecha | Ismael | Eimi | Jose |
+| Fecha | Ismael | Eimi | José |
 |---|---|---|---|
 | **vie 27 nov** | **Pitch** (presenta Eimi, 5 min) | **Pitch**; plan B en USB: PDF del Canva y GIF de la demo | **Pitch**; cronometra y prepara preguntas |
 | sáb 28 nov | Guion de su video; arreglos de `METHOD.md` | Guion de su video; ref. [12] | Guion de su video |
@@ -66,7 +66,7 @@ Canva "ThermoPlace Pitch", 7 diapositivas, unos 40 s cada una. Solo números de 
 |---|---|
 | Ismael | B\*-tree y contorno, simulated annealing, modelo térmico y calibración del paquete |
 | Eimi | Lector de benchmarks, `main.cpp` y la CLI, experimentos E10/E13/E14/E6, figuras 5 y 7 |
-| Jose | Función de costo y métricas, potencia, exportación a HotSpot y validación J15/J17, figuras 3, 4 y 6 |
+| José | Función de costo y métricas, potencia, exportación a HotSpot y validación J15/J17, figuras 3, 4 y 6 |
 
 ## Reglas
 

@@ -199,7 +199,7 @@ def figure4(data, out):
     ax2.set_yscale("log")
     ax2.set_ylabel("solve time (ms, log scale)")
     ax2.set_title("Time per thermal solve", loc="left")
-    fig.suptitle("A 16 × 16 grid is enough: same 0.53 °C error as 64 × 64, 60–75× faster",
+    fig.suptitle("A 16 × 16 grid is enough: same 0.53 °C error as 64 × 64, 64–75× faster",
                  x=0.02, ha="left", fontsize=14, fontweight="bold")
     fig.text(0.02, -0.03, "v1.0; best SA floorplans of ami33 and ami49, seeds 1–5; "
              "power 0.5–2 W/mm²; h = 1.4·10⁵ W/(m²·K), R = 0.20 K/W; HotSpot v7.0 block mode",

@@ -1,6 +1,6 @@
-### 6.3 Power sensitivity (draft — Jose)
+### 6.3 Power sensitivity (draft — José)
 
-> Subsection 6.3 of the final report, to be merged into `RESULTS_SECTION.md`. All numbers were run with the tag `v1.0`; the raw table is the E14 section of `docs/RESULTS.md` (Eimi) and the HotSpot check is J17 in `docs/VALIDATION.md` (Jose).
+> Subsection 6.3 of the final report, to be merged into `RESULTS_SECTION.md`. All numbers were run with the tag `v1.0`; the raw table is the E14 section of `docs/RESULTS.md` (Eimi) and the HotSpot check is J17 in `docs/VALIDATION.md` (José).
 
 With the default power (0.5–2 W/mm², Section 6.2), a thermal weight of 0.25 lowers the peak temperature of ami33 by only 1.18 °C. Real chips usually have a much more uneven power map, with a few hot blocks next to almost idle ones, and that is where moving blocks apart should matter most. We therefore repeated the trade-off with power densities of **0.1–10 W/mm²** (6.91 W on ami33, 220 W on ami49; Table 5.2), with thermal weights γ = 0, 0.25 and 0.5 and SA seeds 1–5.
 
